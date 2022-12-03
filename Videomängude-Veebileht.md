@@ -8,3 +8,5 @@ Marco Kuusk - Github: MarcoKuusk
 Raineri töö: Märuli-seiklusžanri ja tulistamisžanri vahelehtede info (HTML) + kujundus (CSS). Ühendatud lehtede ülevaatamine ja paranduste tegemine. Koodi üleslaadimine GitHubi. Wiki loomine.
 ***
 Marco töö: Pealeht (HTML) ja üldine veebilehe kujundus (CSS ja JavaScript). Spordižanri vahelehe info (HTML). Kõikide lehtede ühendamine.
+
+## - M&R Enterprises
